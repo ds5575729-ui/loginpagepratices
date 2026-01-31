@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+<TextView
+    android:id="@+id/deep"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="login page"
+    android:textSize="20sp"
+    android:textStyle="bold"
+    android:layout_centerHorizontal="true"
+    android:layout_margin="10dp"/>
+    <EditText
+        android:id="@+id/entermail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/deep"
+        android:hint="enter mail"
+        android:layout_margin="10dp"/>
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/entermail"
+        android:hint="password"
+        android:layout_margin="10dp"/>
+
+    <Button
+       android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/password"
+        android:text="enter"
+        android:layout_margin="10dp"/>
+
+</RelativeLayout>
+
+

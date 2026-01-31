@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="Registrationform">
+
+<TextView
+    android:id="@+id/deepu"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="registration form"
+    android:textStyle="bold"
+    android:layout_centerHorizontal="true"
+    android:textColor="@color/green"/>
+    <EditText
+        android:id="@+id/firstname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="first name"
+        android:layout_below="@id/deepu"
+        android:layout_marginTop="20dp"/>
+    <EditText
+        android:id="@+id/lastname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="last name"
+        android:layout_below="@+id/firstname"/>
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="email"
+        android:layout_below="@+id/lastname"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/etpassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="password"
+        android:layout_below="@+id/etEmail"/>
+    <EditText
+        android:id="@+id/etReTypePassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="re type password"
+        android:layout_below="@+id/etpassword"/>
+    <EditText
+        android:id="@+id/etcontact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="contact number"
+        android:inputType="phone"
+        android:layout_below="@+id/etReTypePassword"/>
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="submit"
+        android:layout_below="@+id/etcontact"/>
+
+
+</RelativeLayout>
+
